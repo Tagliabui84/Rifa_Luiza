@@ -1,0 +1,776 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', 'Arial', sans-serif;
+    background: linear-gradient(135deg, #FF3366 0%, #FF6B9D 50%, #FFB6C1 100%);
+    min-height: 100vh;
+    padding: 1rem;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Header Romântico */
+.header {
+    text-align: center;
+    background: linear-gradient(135deg, #FF1493, #FF3366);
+    padding: 2rem;
+    border-radius: 50px;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+}
+
+.header h1 {
+    font-size: 2rem;
+    color: #FFF;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+    margin: 0.5rem 0;
+}
+
+.header h2 {
+    color: #FFF9C4;
+    font-size: 1.3rem;
+}
+
+.heart-decoration {
+    font-size: 1.5rem;
+    letter-spacing: 5px;
+}
+
+/* Romantic Banner */
+.romantic-banner {
+    background: linear-gradient(135deg, #FF69B4, #FF1493);
+    padding: 1rem;
+    border-radius: 30px;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.bears {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+    animation: bounce 1s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.hearts {
+    font-size: 1.5rem;
+    letter-spacing: 10px;
+}
+
+/* Gift Showcase */
+.gift-showcase {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.cesta-image-container {
+    margin-bottom: 1.5rem;
+}
+
+.image-upload-area {
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+}
+
+.upload-placeholder {
+    background: linear-gradient(135deg, #FFE4E1, #FFB6C1);
+    border-radius: 20px;
+    padding: 2rem;
+    text-align: center;
+    font-size: 4rem;
+    transition: all 0.3s;
+    border: 2px dashed #FF1493;
+}
+
+.upload-placeholder:hover {
+    transform: scale(1.02);
+    background: linear-gradient(135deg, #FFD1DC, #FF9EAA);
+}
+
+.upload-placeholder p {
+    font-size: 1rem;
+    color: #FF1493;
+    margin-top: 0.5rem;
+}
+
+.upload-placeholder small {
+    font-size: 0.8rem;
+    color: #FF6B9D;
+}
+
+#cestaImage {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 0.5rem;
+}
+
+.edit-image-btn {
+    background: linear-gradient(135deg, #FF1493, #FF3366);
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 0.5rem;
+    font-size: 0.9rem;
+}
+
+.cesta-items h3 {
+    color: #FF1493;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.items-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.8rem;
+}
+
+.item {
+    background: linear-gradient(135deg, #FFE4E1, #FFB6C1);
+    padding: 0.8rem;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #FF1493;
+    transition: transform 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.05);
+}
+
+/* Info Card */
+.info-card {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.prize-highlight {
+    background: linear-gradient(135deg, #FFE4E1, #FFB6C1);
+    padding: 1.5rem;
+    border-radius: 20px;
+}
+
+.badge {
+    background: #FF1493;
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 25px;
+    font-size: 0.8rem;
+    display: inline-block;
+    margin-bottom: 0.5rem;
+}
+
+.prize-highlight h3 {
+    color: #FF1493;
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.prize-highlight p {
+    font-size: 1.1rem;
+    margin: 0.5rem 0;
+}
+
+.romantic-note {
+    background: #FFF9C4;
+    padding: 0.5rem;
+    border-radius: 15px;
+    margin-top: 0.5rem;
+    font-style: italic;
+    color: #FF1493;
+}
+
+/* Stats Romantic */
+.stats-romantic {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.stat-card {
+    background: linear-gradient(135deg, #FF1493, #FF69B4);
+    color: white;
+    padding: 1rem;
+    border-radius: 20px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+.stat-card span {
+    display: block;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-bottom: 0.5rem;
+}
+
+.stat-card strong {
+    font-size: 1.8rem;
+}
+
+/* Names Section */
+.names-section {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.names-section h2 {
+    color: #FF1493;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #FF69B4;
+    margin-bottom: 1.5rem;
+}
+
+.names-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+    gap: 0.8rem;
+    max-height: 500px;
+    overflow-y: auto;
+    padding: 0.5rem;
+}
+
+.name-item {
+    background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+    border: 2px solid #FFB6C1;
+    border-radius: 50px;
+    padding: 0.8rem;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: bold;
+    color: #FF1493;
+    position: relative;
+    overflow: hidden;
+}
+
+.name-item::before {
+    content: "💕";
+    position: absolute;
+    left: -20px;
+    transition: 0.3s;
+}
+
+.name-item:hover::before {
+    left: 5px;
+}
+
+.name-item:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #FFE4E1, #FFD1DC);
+    border-color: #FF1493;
+}
+
+.name-item.available {
+    background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+    border-color: #FF69B4;
+    cursor: pointer;
+}
+
+.name-item.sold {
+    background: #D3D3D3;
+    border-color: #808080;
+    color: #666;
+    cursor: not-allowed;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.name-item.sold::before {
+    content: "❌";
+}
+
+.name-item.selected {
+    background: linear-gradient(135deg, #FF1493, #FF69B4);
+    border-color: #FF1493;
+    color: white;
+    transform: scale(1.05);
+}
+
+.name-item.selected::before {
+    content: "💖";
+    left: 5px;
+}
+
+/* Selection Section */
+.selection-section {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.selection-section h2 {
+    color: #FF1493;
+    margin-bottom: 1rem;
+}
+
+.selected-names {
+    background: #FFF0F5;
+    border-radius: 20px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    min-height: 80px;
+}
+
+.selected-names .placeholder {
+    color: #FFB6C1;
+    text-align: center;
+    display: block;
+}
+
+.selected-name-tag {
+    display: inline-block;
+    background: linear-gradient(135deg, #FF1493, #FF69B4);
+    color: white;
+    padding: 0.4rem 1rem;
+    border-radius: 50px;
+    margin: 0.3rem;
+    font-size: 0.9rem;
+    animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.selected-name-tag span {
+    cursor: pointer;
+    margin-left: 0.5rem;
+    font-weight: bold;
+}
+
+.total-value {
+    margin: 1rem 0;
+}
+
+.total-value span {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+.total-value strong {
+    font-size: 2rem;
+    color: #FF1493;
+}
+
+.buy-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #FF1493, #FF3366);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 50px;
+    font-size: 1.3rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-weight: bold;
+    box-shadow: 0 5px 15px rgba(255,20,147,0.3);
+}
+
+.buy-btn:hover {
+    transform: scale(0.98);
+    box-shadow: 0 3px 10px rgba(255,20,147,0.4);
+}
+
+/* Romantic Decoration */
+.romantic-decoration {
+    text-align: center;
+    font-size: 1.5rem;
+    margin: 1rem 0;
+    letter-spacing: 10px;
+}
+
+/* How To Romantic */
+.how-to {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.how-to h3 {
+    color: #FF1493;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 0.8rem;
+}
+
+.step {
+    background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+    padding: 0.8rem;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: bold;
+    color: #FF1493;
+}
+
+/* PIX Info Romantic */
+.pix-info {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.pix-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.pix-header h3 {
+    color: #FF1493;
+}
+
+.pix-header span {
+    font-size: 1.5rem;
+}
+
+.pix-key {
+    background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+    padding: 1rem;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 0.5rem;
+}
+
+.pix-key code {
+    font-size: 1.1rem;
+    background: white;
+    padding: 0.3rem 0.8rem;
+    border-radius: 10px;
+    color: #FF1493;
+}
+
+.copy-btn {
+    background: #FF1493;
+    color: white;
+    border: none;
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.pix-note {
+    font-size: 0.85rem;
+    color: #FF69B4;
+    margin-top: 0.5rem;
+}
+
+/* WhatsApp Button */
+.whatsapp-info {
+    margin-bottom: 1.5rem;
+}
+
+.whatsapp-btn {
+    width: 100%;
+    background: linear-gradient(135deg, #25D366, #128C7E);
+    color: white;
+    border: none;
+    padding: 1rem;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: transform 0.2s;
+    font-weight: bold;
+}
+
+.whatsapp-btn:hover {
+    transform: scale(0.98);
+}
+
+/* Participants Section */
+.participants-section {
+    background: rgba(255,255,255,0.95);
+    border-radius: 30px;
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.participants-section h2 {
+    color: #FF1493;
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.participants-list {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.participant-item {
+    background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+    padding: 1rem;
+    border-radius: 20px;
+    margin-bottom: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.participant-name {
+    font-weight: bold;
+    color: #FF1493;
+    font-size: 1.1rem;
+}
+
+.participant-names {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.empty-message {
+    text-align: center;
+    color: #FFB6C1;
+    padding: 2rem;
+}
+
+/* Draw Date */
+.draw-date {
+    margin-bottom: 1.5rem;
+}
+
+.date-card {
+    background: linear-gradient(135deg, #FF1493, #FF69B4);
+    color: white;
+    padding: 1.5rem;
+    border-radius: 30px;
+    text-align: center;
+}
+
+.date-card span {
+    display: block;
+    font-size: 0.9rem;
+    opacity: 0.9;
+    margin-bottom: 0.5rem;
+}
+
+.date-card strong {
+    font-size: 1.3rem;
+    display: block;
+    margin-bottom: 0.5rem;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background: white;
+    border-radius: 30px;
+    padding: 2rem;
+    max-width: 400px;
+    margin: 1rem;
+    text-align: center;
+}
+
+.romantic-modal {
+    background: linear-gradient(135deg, #FFF0F5, #FFE4E1);
+}
+
+.modal-hearts {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.modal-content h3 {
+    color: #FF1493;
+    margin-bottom: 1rem;
+}
+
+.modal-names {
+    background: #FFE4E1;
+    padding: 0.5rem;
+    border-radius: 15px;
+    margin: 0.5rem 0;
+    font-weight: bold;
+    color: #FF1493;
+}
+
+.modal-pix {
+    background: #FFF9C4;
+    padding: 0.75rem;
+    border-radius: 15px;
+    font-family: monospace;
+    font-size: 1.1rem;
+    margin: 1rem 0;
+    color: #FF1493;
+    font-weight: bold;
+}
+
+.modal-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.modal-btn {
+    flex: 1;
+    padding: 0.75rem;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.modal-btn.cancel {
+    background: #FFB6C1;
+    color: #666;
+}
+
+.modal-btn.confirm {
+    background: linear-gradient(135deg, #FF1493, #FF3366);
+    color: white;
+}
+
+/* Toast */
+.toast {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%) translateY(100px);
+    background: linear-gradient(135deg, #FF1493, #FF3366);
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 50px;
+    z-index: 1100;
+    transition: transform 0.3s;
+    font-weight: bold;
+}
+
+.toast.show {
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    background: rgba(255,255,255,0.9);
+    padding: 1.5rem;
+    border-radius: 30px;
+    margin-top: 1rem;
+}
+
+.footer-hearts {
+    font-size: 1.2rem;
+    letter-spacing: 5px;
+    margin-bottom: 0.5rem;
+}
+
+.footer p {
+    color: #FF1493;
+    margin: 0.3rem 0;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .stats-romantic {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .names-grid {
+        grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+    }
+    
+    .header h1 {
+        font-size: 1.5rem;
+    }
+    
+    .items-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    
+    .steps {
+        grid-template-columns: 1fr;
+    }
+    
+    .participant-item {
+        flex-direction: column;
+        text-align: center;
+    }
+}

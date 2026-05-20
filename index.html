@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#FF3366">
+    <meta name="description" content="Rifa Especial Dia dos Namorados - Cesta Romântica com Urso de Pelúcia, Bombons e muito mais!">
+    <link rel="manifest" href="manifest.json">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <title>💕 Rifa do Dia dos Namorados | Cesta Romântica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Romântico -->
+        <div class="header">
+            <div class="heart-decoration">❤️ 💕 ❤️</div>
+            <h1>🎀 Rifa Especial 💝</h1>
+            <h2>Dia dos Namorados</h2>
+            <div class="heart-decoration">💖 💗 💖</div>
+        </div>
+
+        <!-- Banner de Ursinhos e Corações -->
+        <div class="romantic-banner">
+            <div class="bears">
+                🧸 🧸 🧸
+            </div>
+            <div class="hearts">
+                ❤️ 💕 💗 💖 💘
+            </div>
+        </div>
+
+        <!-- Imagem da Cesta e Produtos -->
+        <div class="gift-showcase">
+            <div class="cesta-image-container" id="cestaImageContainer">
+                <div class="image-upload-area" id="imageUploadArea">
+                    <img id="cestaImage" src="" alt="Cesta Dia dos Namorados" style="display: none;">
+                    <div class="upload-placeholder" id="uploadPlaceholder">
+                        🧸🎁💝
+                        <p>Clique para adicionar foto da cesta</p>
+                        <small>Envie uma foto da Cesta Romântica</small>
+                    </div>
+                    <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+                    <button class="edit-image-btn" id="editImageBtn" style="display: none;">📸 Trocar Imagem</button>
+                </div>
+            </div>
+
+            <!-- Itens da Cesta -->
+            <div class="cesta-items">
+                <h3>🎁 Esta cesta contém:</h3>
+                <div class="items-grid">
+                    <div class="item">🧸 Urso de Pelúcia 50cm</div>
+                    <div class="item">🍫 Bombom Ferrero Rocher</div>
+                    <div class="item">🍫 Caixa de Bombom Garoto</div>
+                    <div class="item">🍷 Vinho Tinto Suave</div>
+                    <div class="item">🌹 Rosas Vermelhas</div>
+                    <div class="item">💌 Cartão Personalizado</div>
+                    <div class="item">🍪 Cookies Artesanais</div>
+                    <div class="item">🍬 Corações de Açúcar</div>
+                    <div class="item">🎀 Laço de Fita Vermelho</div>
+                    <div class="item">✨ Glitter Romântico</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Informações da Rifa -->
+        <div class="info-card">
+            <div class="prize-highlight">
+                <span class="badge">🎯 SORTEIO ESPECIAL 🎯</span>
+                <h3>💝 Cesta Romântica Premium 💝</h3>
+                <p>Valor da rifa: <strong>R$ 10,00</strong></p>
+                <div class="romantic-note">
+                    "O amor está no ar! Participe e surpreenda sua pessoa amada"
+                </div>
+            </div>
+        </div>
+
+        <!-- Estatísticas -->
+        <div class="stats-romantic">
+            <div class="stat-card">
+                <span>🎫 Total de Nomes</span>
+                <strong id="totalNames">50</strong>
+            </div>
+            <div class="stat-card">
+                <span>✅ Disponíveis</span>
+                <strong id="availableNames">50</strong>
+            </div>
+            <div class="stat-card">
+                <span>🎉 Vendidos</span>
+                <strong id="soldNames">0</strong>
+            </div>
+            <div class="stat-card">
+                <span>💰 Arrecadado</span>
+                <strong id="totalRaised">R$ 0,00</strong>
+            </div>
+        </div>
+
+        <!-- Lista de Nomes (Participantes) -->
+        <div class="names-section">
+            <h2>💝 Escolha seu nome para concorrer 💝</h2>
+            <p class="subtitle">Clique no nome que deseja comprar</p>
+            <div class="names-grid" id="namesGrid"></div>
+        </div>
+
+        <!-- Nomes Selecionados -->
+        <div class="selection-section romantic">
+            <h2>💕 Seus nomes selecionados 💕</h2>
+            <div class="selected-names" id="selectedNames">
+                <span class="placeholder">Nenhum nome selecionado</span>
+            </div>
+            <div class="total-value">
+                <span>Total a pagar:</span>
+                <strong id="selectedTotal">R$ 0,00</strong>
+            </div>
+            <button class="buy-btn" id="buyBtn" onclick="proceedToPayment()">
+                💝 COMPRAR RIFA 💝
+            </button>
+        </div>
+
+        <!-- Decoração Romântica -->
+        <div class="romantic-decoration">
+            <span>🌹</span> <span>💕</span> <span>🧸</span> <span>💝</span> <span>🌹</span>
+            <span>💖</span> <span>🎀</span> <span>💗</span> <span>🌸</span> <span>💘</span>
+        </div>
+
+        <!-- Como Participar -->
+        <div class="how-to romantic">
+            <h3>📌 Como participar:</h3>
+            <div class="steps">
+                <div class="step">1️⃣ Escolha seu(s) nome(s) preferido(s)</div>
+                <div class="step">2️⃣ Clique em "COMPRAR RIFA"</div>
+                <div class="step">3️⃣ Faça o PIX para a chave abaixo</div>
+                <div class="step">4️⃣ Envie o comprovante via WhatsApp</div>
+                <div class="step">5️⃣ Aguarde a confirmação</div>
+                <div class="step">6️⃣ Participe do sorteio!</div>
+            </div>
+        </div>
+
+        <!-- Informações do PIX Romântico -->
+        <div class="pix-info romantic">
+            <div class="pix-header">
+                <span>💖</span>
+                <h3>CHAVE PIX </h3>
+                <span>💖</span>
+            </div>
+            <div class="pix-key">
+                <strong>📱 CPF:</strong>
+                <code id="pixKey">152.270.297-09</code>
+                <button class="copy-btn" onclick="copyPix()">📋 Copiar</button>
+            </div>
+            <div class="pix-note">
+                💝 Após o pagamento, envie o comprovante para garantir sua participação 💝
+            </div>
+        </div>
+
+        <!-- WhatsApp -->
+        <div class="whatsapp-info">
+            <button class="whatsapp-btn" onclick="sendToWhatsApp()">
+                💌 Enviar Comprovante via WhatsApp 💌
+            </button>
+        </div>
+
+        <!-- Lista de Participantes -->
+        <div class="participants-section romantic">
+            <h2>💑 Participantes Confirmados 💑</h2>
+            <div class="participants-list" id="participantsList">
+                <p class="empty-message">Ainda não há participantes</p>
+            </div>
+        </div>
+
+        <!-- Data do Sorteio -->
+        <div class="draw-date">
+            <div class="date-card">
+                <span>📅 DATA DO SORTEIO 📅</span>
+                <strong>12 de Junho - Dia dos Namorados</strong>
+                <p>Transmissão ao vivo no Instagram</p>
+            </div>
+        </div>
+
+        <!-- Footer Romântico -->
+        <div class="footer">
+            <div class="footer-hearts">❤️ 💕 💗 💖 💘 ❤️</div>
+            <p>© 2026 - Rifa do Dia dos Namorados</p>
+            <p>Desenvolvidor <strong>Tiago Gazzoni Tagliabui @TgTADS</strong></p>
+            <div class="footer-hearts">🧸 🎀 🌹 🍫 💝</div>
+        </div>
+    </div>
+
+    <!-- Modal de Confirmação -->
+    <div class="modal" id="modal">
+        <div class="modal-content romantic-modal">
+            <div class="modal-hearts">💝 💕 💖</div>
+            <h3>✅ Confirmar Compra</h3>
+            <p>Nome(s) selecionado(s):</p>
+            <div class="modal-names" id="modalNames"></div>
+            <p>Valor total: <strong id="modalTotal"></strong></p>
+            <p>Faça o PIX para a chave:</p>
+            <div class="modal-pix">152.270.297-09</div>
+            <div class="modal-buttons">
+                <button class="modal-btn cancel" onclick="closeModal()">Voltar</button>
+                <button class="modal-btn confirm" onclick="confirmPurchase()">Já paguei!</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
